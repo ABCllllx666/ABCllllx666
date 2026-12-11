@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, 我是爱吃折耳根 👋
 
-<!--
-**ABCllllx666/ABCllllx666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+专注于 **AI Agent 开发与工程实践**，持续探索大模型应用落地与开源社区贡献。
 
-Here are some ideas to get you started:
+### 技术方向与技能栈
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **语言与后端**：Python、FastAPI、Asyncio、HTTP / REST API、SQLite / PostgreSQL
+- **AI Agent 工程**：Agent 工作流编排（LangGraph / Multi-Agent）、Function Calling / Tool Use、**MCP（Model Context Protocol）**、上下文与记忆管理
+- **RAG 与检索增强**：文档解析、向量检索 / 混合检索（Hybrid Search）、重排与评测
+- **工程化与协作**：Git / GitHub 开源协作、Pytest 单元测试、Docker、Linux、LLM 评测与调试
+
+### 开源贡献
+
+<!-- OPEN_SOURCE_PRS_START -->
+持续贡献中，已合入的外部开源 PR 将自动同步展示在这里。
+<!-- OPEN_SOURCE_PRS_END -->
