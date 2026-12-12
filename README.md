@@ -12,5 +12,12 @@
 ### 开源贡献
 
 <!-- OPEN_SOURCE_PRS_START -->
-持续贡献中，已合入的外部开源 PR 将自动同步展示在这里。
+<details open>
+<summary>全部已合入外部开源 PR（1）</summary>
+
+| 仓库 | Star | PR | 合入日期 |
+| :--- | :---: | :--- | :---: |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ★88.1k | [#9004](https://github.com/career-ops-hq/career-ops/pull/9004) refactor(providers): extract shared attrsOf helper (#8995) | 2026-12-12 |
+
+</details>
 <!-- OPEN_SOURCE_PRS_END -->
