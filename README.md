@@ -13,11 +13,12 @@
 
 <!-- OPEN_SOURCE_PRS_START -->
 <details open>
-<summary>全部已合入外部开源 PR（1）</summary>
+<summary>全部已合入外部开源 PR（2）</summary>
 
 | 仓库 | Star | PR | 合入日期 |
 | :--- | :---: | :--- | :---: |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ★90.3k | [#9004](https://github.com/career-ops-hq/career-ops/pull/9004) refactor(providers): extract shared attrsOf helper (#8995) | 2026-12-12 |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★86.8k | [#9687](https://github.com/bytedance/deer-flow/pull/9687) fix(models): validate expiresAt and Codex account_id fallback in cred... | 2026-12-24 |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ★90.5k | [#9004](https://github.com/career-ops-hq/career-ops/pull/9004) refactor(providers): extract shared attrsOf helper (#8995) | 2026-12-12 |
 
 </details>
 <!-- OPEN_SOURCE_PRS_END -->
